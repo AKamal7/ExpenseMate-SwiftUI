@@ -1,0 +1,2354 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F73D6A592F755710006610A7 /* ReportsFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */; };
+		F73D6A5D2F7558E3006610A7 /* AddEditExpenseFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */; };
+		F77023DE2F6C19E9000624F5 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F77023E32F6C19EC000624F5 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F77023E72F6C19F0000624F5 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F77023EC2F6C19F3000624F5 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F7A23CA12F696A1200D00DD0 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7A23CA22F696A1200D00DD0 /* CoreKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23CB52F696A1D00D00DD0 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F7A23CB62F696A1D00D00DD0 /* DesignSystem.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23CC82F696A2600D00DD0 /* AppDI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CC02F696A2600D00DD0 /* AppDI.framework */; };
+		F7A23CC92F696A2600D00DD0 /* AppDI.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CC02F696A2600D00DD0 /* AppDI.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23CDB2F696A2D00D00DD0 /* DatabaseKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */; };
+		F7A23CDC2F696A2D00D00DD0 /* DatabaseKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23CEE2F696A3500D00DD0 /* AnalyticsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */; };
+		F7A23CEF2F696A3500D00DD0 /* AnalyticsKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23D012F696A4200D00DD0 /* DashboardFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CF92F696A4200D00DD0 /* DashboardFeature.framework */; };
+		F7A23D022F696A4200D00DD0 /* DashboardFeature.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CF92F696A4200D00DD0 /* DashboardFeature.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23D142F696A4A00D00DD0 /* ExpensesFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D0C2F696A4A00D00DD0 /* ExpensesFeature.framework */; };
+		F7A23D152F696A4A00D00DD0 /* ExpensesFeature.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D0C2F696A4A00D00DD0 /* ExpensesFeature.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23D272F696A5200D00DD0 /* AddEditExpenseFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */; };
+		F7A23D282F696A5200D00DD0 /* AddEditExpenseFeature.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23D3A2F696A5A00D00DD0 /* ReportsFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */; };
+		F7A23D3B2F696A5A00D00DD0 /* ReportsFeature.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A23D4D2F696A6300D00DD0 /* CategoriesFeature.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D452F696A6300D00DD0 /* CategoriesFeature.framework */; };
+		F7A23D4E2F696A6300D00DD0 /* CategoriesFeature.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23D452F696A6300D00DD0 /* CategoriesFeature.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		F7A406BD2F7540A50068CE3F /* AnalyticsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */; };
+		F7A406C12F7541070068CE3F /* AnalyticsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */; };
+		F7D30CA82F69A1760027E922 /* DatabaseKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */; };
+		F7D30CAD2F69A1F90027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CB22F69A2F50027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CB62F69A4A90027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CBB2F69A4B40027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CC02F69A4B90027E922 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F7D30CC42F69A4BF0027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CC92F69A4C40027E922 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F7D30CCD2F69A4CB0027E922 /* CoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23C992F696A1200D00DD0 /* CoreKit.framework */; };
+		F7D30CD22F69A4CE0027E922 /* DesignSystem.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */; };
+		F7D30CD62F69A4DC0027E922 /* AnalyticsKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F73D6A5B2F755710006610A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D312F696A5A00D00DD0;
+			remoteInfo = ReportsFeature;
+		};
+		F73D6A5F2F7558E3006610A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D1E2F696A5200D00DD0;
+			remoteInfo = AddEditExpenseFeature;
+		};
+		F77023E02F6C19E9000624F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F77023E52F6C19EC000624F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F77023E92F6C19F0000624F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F77023EE2F6C19F3000624F5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F7A23C9F2F696A1200D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7A23CB32F696A1D00D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F7A23CC62F696A2600D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CBF2F696A2600D00DD0;
+			remoteInfo = AppDI;
+		};
+		F7A23CD92F696A2D00D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CD22F696A2D00D00DD0;
+			remoteInfo = DatabaseKit;
+		};
+		F7A23CEC2F696A3500D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CE52F696A3500D00DD0;
+			remoteInfo = AnalyticsKit;
+		};
+		F7A23CFF2F696A4200D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CF82F696A4200D00DD0;
+			remoteInfo = DashboardFeature;
+		};
+		F7A23D122F696A4A00D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D0B2F696A4A00D00DD0;
+			remoteInfo = ExpensesFeature;
+		};
+		F7A23D252F696A5200D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D1E2F696A5200D00DD0;
+			remoteInfo = AddEditExpenseFeature;
+		};
+		F7A23D382F696A5A00D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D312F696A5A00D00DD0;
+			remoteInfo = ReportsFeature;
+		};
+		F7A23D4B2F696A6300D00DD0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23D442F696A6300D00DD0;
+			remoteInfo = CategoriesFeature;
+		};
+		F7A406BF2F7540A50068CE3F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CE52F696A3500D00DD0;
+			remoteInfo = AnalyticsKit;
+		};
+		F7A406C32F7541070068CE3F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CE52F696A3500D00DD0;
+			remoteInfo = AnalyticsKit;
+		};
+		F7D30CAA2F69A1760027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CD22F696A2D00D00DD0;
+			remoteInfo = DatabaseKit;
+		};
+		F7D30CAF2F69A1F90027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CB42F69A2F50027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CB82F69A4A90027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CBD2F69A4B40027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CC22F69A4B90027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F7D30CC62F69A4BF0027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CCB2F69A4C40027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F7D30CCF2F69A4CB0027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23C982F696A1200D00DD0;
+			remoteInfo = CoreKit;
+		};
+		F7D30CD42F69A4CE0027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CAC2F696A1D00D00DD0;
+			remoteInfo = DesignSystem;
+		};
+		F7D30CD82F69A4DC0027E922 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7A23C762F69698100D00DD0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7A23CE52F696A3500D00DD0;
+			remoteInfo = AnalyticsKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F7A23CA72F696A1200D00DD0 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				F7A23CA22F696A1200D00DD0 /* CoreKit.framework in Embed Frameworks */,
+				F7A23CEF2F696A3500D00DD0 /* AnalyticsKit.framework in Embed Frameworks */,
+				F7A23CC92F696A2600D00DD0 /* AppDI.framework in Embed Frameworks */,
+				F7A23CDC2F696A2D00D00DD0 /* DatabaseKit.framework in Embed Frameworks */,
+				F7A23D152F696A4A00D00DD0 /* ExpensesFeature.framework in Embed Frameworks */,
+				F7A23D022F696A4200D00DD0 /* DashboardFeature.framework in Embed Frameworks */,
+				F7A23D282F696A5200D00DD0 /* AddEditExpenseFeature.framework in Embed Frameworks */,
+				F7A23D4E2F696A6300D00DD0 /* CategoriesFeature.framework in Embed Frameworks */,
+				F7A23D3B2F696A5A00D00DD0 /* ReportsFeature.framework in Embed Frameworks */,
+				F7A23CB62F696A1D00D00DD0 /* DesignSystem.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F7A23C7E2F69698100D00DD0 /* ExpenseMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExpenseMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23C992F696A1200D00DD0 /* CoreKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CoreKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DesignSystem.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23CC02F696A2600D00DD0 /* AppDI.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppDI.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DatabaseKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AnalyticsKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23CF92F696A4200D00DD0 /* DashboardFeature.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = DashboardFeature.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23D0C2F696A4A00D00DD0 /* ExpensesFeature.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ExpensesFeature.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AddEditExpenseFeature.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = ReportsFeature.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A23D452F696A6300D00DD0 /* CategoriesFeature.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = CategoriesFeature.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7A4069E2F7425EA0068CE3F /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/CoreData.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F77023F22F6C1B07000624F5 /* Exceptions for "AppDI" folder in "ExpenseMate" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppContainer.swift,
+			);
+			target = F7A23C7D2F69698100D00DD0 /* ExpenseMate */;
+		};
+		F7A23CA32F696A1200D00DD0 /* Exceptions for "CoreKit" folder in "CoreKit" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				CoreKit.h,
+			);
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+		};
+		F7A23CB72F696A1D00D00DD0 /* Exceptions for "DesignSystem" folder in "DesignSystem" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				DesignSystem.h,
+			);
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+		};
+		F7A23CCA2F696A2600D00DD0 /* Exceptions for "AppDI" folder in "AppDI" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppContainer.swift,
+			);
+			publicHeaders = (
+				AppDI.h,
+			);
+			target = F7A23CBF2F696A2600D00DD0 /* AppDI */;
+		};
+		F7A23CDD2F696A2D00D00DD0 /* Exceptions for "DatabaseKit" folder in "DatabaseKit" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				DatabaseKit.h,
+			);
+			target = F7A23CD22F696A2D00D00DD0 /* DatabaseKit */;
+		};
+		F7A23CF02F696A3500D00DD0 /* Exceptions for "AnalyticsKit" folder in "AnalyticsKit" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				AnalyticsKit.h,
+			);
+			target = F7A23CE52F696A3500D00DD0 /* AnalyticsKit */;
+		};
+		F7A23D032F696A4200D00DD0 /* Exceptions for "DashboardFeature" folder in "DashboardFeature" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				DashboardFeature.h,
+			);
+			target = F7A23CF82F696A4200D00DD0 /* DashboardFeature */;
+		};
+		F7A23D162F696A4A00D00DD0 /* Exceptions for "ExpensesFeature" folder in "ExpensesFeature" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				ExpensesFeature.h,
+			);
+			target = F7A23D0B2F696A4A00D00DD0 /* ExpensesFeature */;
+		};
+		F7A23D292F696A5200D00DD0 /* Exceptions for "AddEditExpenseFeature" folder in "AddEditExpenseFeature" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				AddEditExpenseFeature.h,
+			);
+			target = F7A23D1E2F696A5200D00DD0 /* AddEditExpenseFeature */;
+		};
+		F7A23D3C2F696A5A00D00DD0 /* Exceptions for "ReportsFeature" folder in "ReportsFeature" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				ReportsFeature.h,
+			);
+			target = F7A23D312F696A5A00D00DD0 /* ReportsFeature */;
+		};
+		F7A23D4F2F696A6300D00DD0 /* Exceptions for "CategoriesFeature" folder in "CategoriesFeature" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			publicHeaders = (
+				CategoriesFeature.h,
+			);
+			target = F7A23D442F696A6300D00DD0 /* CategoriesFeature */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F7A23C802F69698100D00DD0 /* ExpenseMate */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ExpenseMate;
+			sourceTree = "<group>";
+		};
+		F7A23C9A2F696A1200D00DD0 /* CoreKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23CA32F696A1200D00DD0 /* Exceptions for "CoreKit" folder in "CoreKit" target */,
+			);
+			path = CoreKit;
+			sourceTree = "<group>";
+		};
+		F7A23CAE2F696A1D00D00DD0 /* DesignSystem */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23CB72F696A1D00D00DD0 /* Exceptions for "DesignSystem" folder in "DesignSystem" target */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		F7A23CC12F696A2600D00DD0 /* AppDI */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F77023F22F6C1B07000624F5 /* Exceptions for "AppDI" folder in "ExpenseMate" target */,
+				F7A23CCA2F696A2600D00DD0 /* Exceptions for "AppDI" folder in "AppDI" target */,
+			);
+			path = AppDI;
+			sourceTree = "<group>";
+		};
+		F7A23CD42F696A2D00D00DD0 /* DatabaseKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23CDD2F696A2D00D00DD0 /* Exceptions for "DatabaseKit" folder in "DatabaseKit" target */,
+			);
+			path = DatabaseKit;
+			sourceTree = "<group>";
+		};
+		F7A23CE72F696A3500D00DD0 /* AnalyticsKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23CF02F696A3500D00DD0 /* Exceptions for "AnalyticsKit" folder in "AnalyticsKit" target */,
+			);
+			path = AnalyticsKit;
+			sourceTree = "<group>";
+		};
+		F7A23CFA2F696A4200D00DD0 /* DashboardFeature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23D032F696A4200D00DD0 /* Exceptions for "DashboardFeature" folder in "DashboardFeature" target */,
+			);
+			path = DashboardFeature;
+			sourceTree = "<group>";
+		};
+		F7A23D0D2F696A4A00D00DD0 /* ExpensesFeature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23D162F696A4A00D00DD0 /* Exceptions for "ExpensesFeature" folder in "ExpensesFeature" target */,
+			);
+			path = ExpensesFeature;
+			sourceTree = "<group>";
+		};
+		F7A23D202F696A5200D00DD0 /* AddEditExpenseFeature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23D292F696A5200D00DD0 /* Exceptions for "AddEditExpenseFeature" folder in "AddEditExpenseFeature" target */,
+			);
+			path = AddEditExpenseFeature;
+			sourceTree = "<group>";
+		};
+		F7A23D332F696A5A00D00DD0 /* ReportsFeature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23D3C2F696A5A00D00DD0 /* Exceptions for "ReportsFeature" folder in "ReportsFeature" target */,
+			);
+			path = ReportsFeature;
+			sourceTree = "<group>";
+		};
+		F7A23D462F696A6300D00DD0 /* CategoriesFeature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F7A23D4F2F696A6300D00DD0 /* Exceptions for "CategoriesFeature" folder in "CategoriesFeature" target */,
+			);
+			path = CategoriesFeature;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F7A23C7B2F69698100D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7A23CA12F696A1200D00DD0 /* CoreKit.framework in Frameworks */,
+				F7A23CEE2F696A3500D00DD0 /* AnalyticsKit.framework in Frameworks */,
+				F7A23CC82F696A2600D00DD0 /* AppDI.framework in Frameworks */,
+				F7A23CDB2F696A2D00D00DD0 /* DatabaseKit.framework in Frameworks */,
+				F7A23D142F696A4A00D00DD0 /* ExpensesFeature.framework in Frameworks */,
+				F7A23D012F696A4200D00DD0 /* DashboardFeature.framework in Frameworks */,
+				F7A23D272F696A5200D00DD0 /* AddEditExpenseFeature.framework in Frameworks */,
+				F7A23D4D2F696A6300D00DD0 /* CategoriesFeature.framework in Frameworks */,
+				F7A23D3A2F696A5A00D00DD0 /* ReportsFeature.framework in Frameworks */,
+				F7A23CB52F696A1D00D00DD0 /* DesignSystem.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23C962F696A1200D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CAA2F696A1D00D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CBD2F696A2600D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7D30CD62F69A4DC0027E922 /* AnalyticsKit.framework in Frameworks */,
+				F7D30CB22F69A2F50027E922 /* CoreKit.framework in Frameworks */,
+				F7D30CA82F69A1760027E922 /* DatabaseKit.framework in Frameworks */,
+				F73D6A592F755710006610A7 /* ReportsFeature.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CD02F696A2D00D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7D30CAD2F69A1F90027E922 /* CoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CE32F696A3500D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7D30CB62F69A4A90027E922 /* CoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CF62F696A4200D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7A406C12F7541070068CE3F /* AnalyticsKit.framework in Frameworks */,
+				F7D30CBB2F69A4B40027E922 /* CoreKit.framework in Frameworks */,
+				F7D30CC02F69A4B90027E922 /* DesignSystem.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D092F696A4A00D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7D30CC42F69A4BF0027E922 /* CoreKit.framework in Frameworks */,
+				F7D30CC92F69A4C40027E922 /* DesignSystem.framework in Frameworks */,
+				F73D6A5D2F7558E3006610A7 /* AddEditExpenseFeature.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D1C2F696A5200D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7D30CCD2F69A4CB0027E922 /* CoreKit.framework in Frameworks */,
+				F7D30CD22F69A4CE0027E922 /* DesignSystem.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D2F2F696A5A00D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7A406BD2F7540A50068CE3F /* AnalyticsKit.framework in Frameworks */,
+				F77023DE2F6C19E9000624F5 /* CoreKit.framework in Frameworks */,
+				F77023E32F6C19EC000624F5 /* DesignSystem.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D422F696A6300D00DD0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F77023E72F6C19F0000624F5 /* CoreKit.framework in Frameworks */,
+				F77023EC2F6C19F3000624F5 /* DesignSystem.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F7A23C752F69698100D00DD0 = {
+			isa = PBXGroup;
+			children = (
+				F7A23C802F69698100D00DD0 /* ExpenseMate */,
+				F7A23C9A2F696A1200D00DD0 /* CoreKit */,
+				F7A23CAE2F696A1D00D00DD0 /* DesignSystem */,
+				F7A23CC12F696A2600D00DD0 /* AppDI */,
+				F7A23CD42F696A2D00D00DD0 /* DatabaseKit */,
+				F7A23CE72F696A3500D00DD0 /* AnalyticsKit */,
+				F7A23CFA2F696A4200D00DD0 /* DashboardFeature */,
+				F7A23D0D2F696A4A00D00DD0 /* ExpensesFeature */,
+				F7A23D202F696A5200D00DD0 /* AddEditExpenseFeature */,
+				F7A23D332F696A5A00D00DD0 /* ReportsFeature */,
+				F7A23D462F696A6300D00DD0 /* CategoriesFeature */,
+				F7D30CA72F69A1760027E922 /* Frameworks */,
+				F7A23C7F2F69698100D00DD0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F7A23C7F2F69698100D00DD0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7A23C7E2F69698100D00DD0 /* ExpenseMate.app */,
+				F7A23C992F696A1200D00DD0 /* CoreKit.framework */,
+				F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */,
+				F7A23CC02F696A2600D00DD0 /* AppDI.framework */,
+				F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */,
+				F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */,
+				F7A23CF92F696A4200D00DD0 /* DashboardFeature.framework */,
+				F7A23D0C2F696A4A00D00DD0 /* ExpensesFeature.framework */,
+				F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */,
+				F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */,
+				F7A23D452F696A6300D00DD0 /* CategoriesFeature.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F7D30CA72F69A1760027E922 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F7A4069E2F7425EA0068CE3F /* CoreData.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		F7A23C942F696A1200D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CA82F696A1D00D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CBB2F696A2600D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CCE2F696A2D00D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CE12F696A3500D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CF42F696A4200D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D072F696A4A00D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D1A2F696A5200D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D2D2F696A5A00D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D402F696A6300D00DD0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		F7A23C7D2F69698100D00DD0 /* ExpenseMate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23C912F69698200D00DD0 /* Build configuration list for PBXNativeTarget "ExpenseMate" */;
+			buildPhases = (
+				F7A23C7A2F69698100D00DD0 /* Sources */,
+				F7A23C7B2F69698100D00DD0 /* Frameworks */,
+				F7A23C7C2F69698100D00DD0 /* Resources */,
+				F7A23CA72F696A1200D00DD0 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7A23CA02F696A1200D00DD0 /* PBXTargetDependency */,
+				F7A23CB42F696A1D00D00DD0 /* PBXTargetDependency */,
+				F7A23CC72F696A2600D00DD0 /* PBXTargetDependency */,
+				F7A23CDA2F696A2D00D00DD0 /* PBXTargetDependency */,
+				F7A23CED2F696A3500D00DD0 /* PBXTargetDependency */,
+				F7A23D002F696A4200D00DD0 /* PBXTargetDependency */,
+				F7A23D132F696A4A00D00DD0 /* PBXTargetDependency */,
+				F7A23D262F696A5200D00DD0 /* PBXTargetDependency */,
+				F7A23D392F696A5A00D00DD0 /* PBXTargetDependency */,
+				F7A23D4C2F696A6300D00DD0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23C802F69698100D00DD0 /* ExpenseMate */,
+			);
+			name = ExpenseMate;
+			packageProductDependencies = (
+			);
+			productName = ExpenseMate;
+			productReference = F7A23C7E2F69698100D00DD0 /* ExpenseMate.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7A23C982F696A1200D00DD0 /* CoreKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23CA42F696A1200D00DD0 /* Build configuration list for PBXNativeTarget "CoreKit" */;
+			buildPhases = (
+				F7A23C942F696A1200D00DD0 /* Headers */,
+				F7A23C952F696A1200D00DD0 /* Sources */,
+				F7A23C962F696A1200D00DD0 /* Frameworks */,
+				F7A23C972F696A1200D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23C9A2F696A1200D00DD0 /* CoreKit */,
+			);
+			name = CoreKit;
+			packageProductDependencies = (
+			);
+			productName = CoreKit;
+			productReference = F7A23C992F696A1200D00DD0 /* CoreKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23CAC2F696A1D00D00DD0 /* DesignSystem */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23CB82F696A1D00D00DD0 /* Build configuration list for PBXNativeTarget "DesignSystem" */;
+			buildPhases = (
+				F7A23CA82F696A1D00D00DD0 /* Headers */,
+				F7A23CA92F696A1D00D00DD0 /* Sources */,
+				F7A23CAA2F696A1D00D00DD0 /* Frameworks */,
+				F7A23CAB2F696A1D00D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23CAE2F696A1D00D00DD0 /* DesignSystem */,
+			);
+			name = DesignSystem;
+			packageProductDependencies = (
+			);
+			productName = DesignSystem;
+			productReference = F7A23CAD2F696A1D00D00DD0 /* DesignSystem.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23CBF2F696A2600D00DD0 /* AppDI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23CCB2F696A2600D00DD0 /* Build configuration list for PBXNativeTarget "AppDI" */;
+			buildPhases = (
+				F7A23CBB2F696A2600D00DD0 /* Headers */,
+				F7A23CBC2F696A2600D00DD0 /* Sources */,
+				F7A23CBD2F696A2600D00DD0 /* Frameworks */,
+				F7A23CBE2F696A2600D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CAB2F69A1760027E922 /* PBXTargetDependency */,
+				F7D30CB52F69A2F50027E922 /* PBXTargetDependency */,
+				F7D30CD92F69A4DC0027E922 /* PBXTargetDependency */,
+				F73D6A5C2F755710006610A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23CC12F696A2600D00DD0 /* AppDI */,
+			);
+			name = AppDI;
+			packageProductDependencies = (
+			);
+			productName = AppDI;
+			productReference = F7A23CC02F696A2600D00DD0 /* AppDI.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23CD22F696A2D00D00DD0 /* DatabaseKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23CDE2F696A2D00D00DD0 /* Build configuration list for PBXNativeTarget "DatabaseKit" */;
+			buildPhases = (
+				F7A23CCE2F696A2D00D00DD0 /* Headers */,
+				F7A23CCF2F696A2D00D00DD0 /* Sources */,
+				F7A23CD02F696A2D00D00DD0 /* Frameworks */,
+				F7A23CD12F696A2D00D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CB02F69A1F90027E922 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23CD42F696A2D00D00DD0 /* DatabaseKit */,
+			);
+			name = DatabaseKit;
+			packageProductDependencies = (
+			);
+			productName = DatabaseKit;
+			productReference = F7A23CD32F696A2D00D00DD0 /* DatabaseKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23CE52F696A3500D00DD0 /* AnalyticsKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23CF12F696A3500D00DD0 /* Build configuration list for PBXNativeTarget "AnalyticsKit" */;
+			buildPhases = (
+				F7A23CE12F696A3500D00DD0 /* Headers */,
+				F7A23CE22F696A3500D00DD0 /* Sources */,
+				F7A23CE32F696A3500D00DD0 /* Frameworks */,
+				F7A23CE42F696A3500D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CB92F69A4A90027E922 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23CE72F696A3500D00DD0 /* AnalyticsKit */,
+			);
+			name = AnalyticsKit;
+			packageProductDependencies = (
+			);
+			productName = AnalyticsKit;
+			productReference = F7A23CE62F696A3500D00DD0 /* AnalyticsKit.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23CF82F696A4200D00DD0 /* DashboardFeature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23D042F696A4200D00DD0 /* Build configuration list for PBXNativeTarget "DashboardFeature" */;
+			buildPhases = (
+				F7A23CF42F696A4200D00DD0 /* Headers */,
+				F7A23CF52F696A4200D00DD0 /* Sources */,
+				F7A23CF62F696A4200D00DD0 /* Frameworks */,
+				F7A23CF72F696A4200D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CBE2F69A4B40027E922 /* PBXTargetDependency */,
+				F7D30CC32F69A4B90027E922 /* PBXTargetDependency */,
+				F7A406C42F7541070068CE3F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23CFA2F696A4200D00DD0 /* DashboardFeature */,
+			);
+			name = DashboardFeature;
+			packageProductDependencies = (
+			);
+			productName = DashboardFeature;
+			productReference = F7A23CF92F696A4200D00DD0 /* DashboardFeature.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23D0B2F696A4A00D00DD0 /* ExpensesFeature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23D172F696A4A00D00DD0 /* Build configuration list for PBXNativeTarget "ExpensesFeature" */;
+			buildPhases = (
+				F7A23D072F696A4A00D00DD0 /* Headers */,
+				F7A23D082F696A4A00D00DD0 /* Sources */,
+				F7A23D092F696A4A00D00DD0 /* Frameworks */,
+				F7A23D0A2F696A4A00D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CC72F69A4BF0027E922 /* PBXTargetDependency */,
+				F7D30CCC2F69A4C40027E922 /* PBXTargetDependency */,
+				F73D6A602F7558E3006610A7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23D0D2F696A4A00D00DD0 /* ExpensesFeature */,
+			);
+			name = ExpensesFeature;
+			packageProductDependencies = (
+			);
+			productName = ExpensesFeature;
+			productReference = F7A23D0C2F696A4A00D00DD0 /* ExpensesFeature.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23D1E2F696A5200D00DD0 /* AddEditExpenseFeature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23D2A2F696A5200D00DD0 /* Build configuration list for PBXNativeTarget "AddEditExpenseFeature" */;
+			buildPhases = (
+				F7A23D1A2F696A5200D00DD0 /* Headers */,
+				F7A23D1B2F696A5200D00DD0 /* Sources */,
+				F7A23D1C2F696A5200D00DD0 /* Frameworks */,
+				F7A23D1D2F696A5200D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7D30CD02F69A4CB0027E922 /* PBXTargetDependency */,
+				F7D30CD52F69A4CE0027E922 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23D202F696A5200D00DD0 /* AddEditExpenseFeature */,
+			);
+			name = AddEditExpenseFeature;
+			packageProductDependencies = (
+			);
+			productName = AddEditExpenseFeature;
+			productReference = F7A23D1F2F696A5200D00DD0 /* AddEditExpenseFeature.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23D312F696A5A00D00DD0 /* ReportsFeature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23D3D2F696A5A00D00DD0 /* Build configuration list for PBXNativeTarget "ReportsFeature" */;
+			buildPhases = (
+				F7A23D2D2F696A5A00D00DD0 /* Headers */,
+				F7A23D2E2F696A5A00D00DD0 /* Sources */,
+				F7A23D2F2F696A5A00D00DD0 /* Frameworks */,
+				F7A23D302F696A5A00D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F77023E12F6C19E9000624F5 /* PBXTargetDependency */,
+				F77023E62F6C19EC000624F5 /* PBXTargetDependency */,
+				F7A406C02F7540A50068CE3F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23D332F696A5A00D00DD0 /* ReportsFeature */,
+			);
+			name = ReportsFeature;
+			packageProductDependencies = (
+			);
+			productName = ReportsFeature;
+			productReference = F7A23D322F696A5A00D00DD0 /* ReportsFeature.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		F7A23D442F696A6300D00DD0 /* CategoriesFeature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7A23D502F696A6300D00DD0 /* Build configuration list for PBXNativeTarget "CategoriesFeature" */;
+			buildPhases = (
+				F7A23D402F696A6300D00DD0 /* Headers */,
+				F7A23D412F696A6300D00DD0 /* Sources */,
+				F7A23D422F696A6300D00DD0 /* Frameworks */,
+				F7A23D432F696A6300D00DD0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F77023EA2F6C19F0000624F5 /* PBXTargetDependency */,
+				F77023EF2F6C19F3000624F5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F7A23D462F696A6300D00DD0 /* CategoriesFeature */,
+			);
+			name = CategoriesFeature;
+			packageProductDependencies = (
+			);
+			productName = CategoriesFeature;
+			productReference = F7A23D452F696A6300D00DD0 /* CategoriesFeature.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F7A23C762F69698100D00DD0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F7A23C7D2F69698100D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23C982F696A1200D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23CAC2F696A1D00D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23CBF2F696A2600D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23CD22F696A2D00D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23CE52F696A3500D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23CF82F696A4200D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23D0B2F696A4A00D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23D1E2F696A5200D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23D312F696A5A00D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7A23D442F696A6300D00DD0 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = F7A23C792F69698100D00DD0 /* Build configuration list for PBXProject "ExpenseMate" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F7A23C752F69698100D00DD0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F7A23C7F2F69698100D00DD0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F7A23C7D2F69698100D00DD0 /* ExpenseMate */,
+				F7A23C982F696A1200D00DD0 /* CoreKit */,
+				F7A23CAC2F696A1D00D00DD0 /* DesignSystem */,
+				F7A23CBF2F696A2600D00DD0 /* AppDI */,
+				F7A23CD22F696A2D00D00DD0 /* DatabaseKit */,
+				F7A23CE52F696A3500D00DD0 /* AnalyticsKit */,
+				F7A23CF82F696A4200D00DD0 /* DashboardFeature */,
+				F7A23D0B2F696A4A00D00DD0 /* ExpensesFeature */,
+				F7A23D1E2F696A5200D00DD0 /* AddEditExpenseFeature */,
+				F7A23D312F696A5A00D00DD0 /* ReportsFeature */,
+				F7A23D442F696A6300D00DD0 /* CategoriesFeature */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F7A23C7C2F69698100D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23C972F696A1200D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CAB2F696A1D00D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CBE2F696A2600D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CD12F696A2D00D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CE42F696A3500D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CF72F696A4200D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D0A2F696A4A00D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D1D2F696A5200D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D302F696A5A00D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D432F696A6300D00DD0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F7A23C7A2F69698100D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23C952F696A1200D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CA92F696A1D00D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CBC2F696A2600D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CCF2F696A2D00D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CE22F696A3500D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23CF52F696A4200D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D082F696A4A00D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D1B2F696A5200D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D2E2F696A5A00D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7A23D412F696A6300D00DD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F73D6A5C2F755710006610A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D312F696A5A00D00DD0 /* ReportsFeature */;
+			targetProxy = F73D6A5B2F755710006610A7 /* PBXContainerItemProxy */;
+		};
+		F73D6A602F7558E3006610A7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D1E2F696A5200D00DD0 /* AddEditExpenseFeature */;
+			targetProxy = F73D6A5F2F7558E3006610A7 /* PBXContainerItemProxy */;
+		};
+		F77023E12F6C19E9000624F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F77023E02F6C19E9000624F5 /* PBXContainerItemProxy */;
+		};
+		F77023E62F6C19EC000624F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F77023E52F6C19EC000624F5 /* PBXContainerItemProxy */;
+		};
+		F77023EA2F6C19F0000624F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F77023E92F6C19F0000624F5 /* PBXContainerItemProxy */;
+		};
+		F77023EF2F6C19F3000624F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F77023EE2F6C19F3000624F5 /* PBXContainerItemProxy */;
+		};
+		F7A23CA02F696A1200D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7A23C9F2F696A1200D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23CB42F696A1D00D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F7A23CB32F696A1D00D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23CC72F696A2600D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CBF2F696A2600D00DD0 /* AppDI */;
+			targetProxy = F7A23CC62F696A2600D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23CDA2F696A2D00D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CD22F696A2D00D00DD0 /* DatabaseKit */;
+			targetProxy = F7A23CD92F696A2D00D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23CED2F696A3500D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CE52F696A3500D00DD0 /* AnalyticsKit */;
+			targetProxy = F7A23CEC2F696A3500D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23D002F696A4200D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CF82F696A4200D00DD0 /* DashboardFeature */;
+			targetProxy = F7A23CFF2F696A4200D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23D132F696A4A00D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D0B2F696A4A00D00DD0 /* ExpensesFeature */;
+			targetProxy = F7A23D122F696A4A00D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23D262F696A5200D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D1E2F696A5200D00DD0 /* AddEditExpenseFeature */;
+			targetProxy = F7A23D252F696A5200D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23D392F696A5A00D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D312F696A5A00D00DD0 /* ReportsFeature */;
+			targetProxy = F7A23D382F696A5A00D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A23D4C2F696A6300D00DD0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23D442F696A6300D00DD0 /* CategoriesFeature */;
+			targetProxy = F7A23D4B2F696A6300D00DD0 /* PBXContainerItemProxy */;
+		};
+		F7A406C02F7540A50068CE3F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CE52F696A3500D00DD0 /* AnalyticsKit */;
+			targetProxy = F7A406BF2F7540A50068CE3F /* PBXContainerItemProxy */;
+		};
+		F7A406C42F7541070068CE3F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CE52F696A3500D00DD0 /* AnalyticsKit */;
+			targetProxy = F7A406C32F7541070068CE3F /* PBXContainerItemProxy */;
+		};
+		F7D30CAB2F69A1760027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CD22F696A2D00D00DD0 /* DatabaseKit */;
+			targetProxy = F7D30CAA2F69A1760027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CB02F69A1F90027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CAF2F69A1F90027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CB52F69A2F50027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CB42F69A2F50027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CB92F69A4A90027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CB82F69A4A90027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CBE2F69A4B40027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CBD2F69A4B40027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CC32F69A4B90027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F7D30CC22F69A4B90027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CC72F69A4BF0027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CC62F69A4BF0027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CCC2F69A4C40027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F7D30CCB2F69A4C40027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CD02F69A4CB0027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23C982F696A1200D00DD0 /* CoreKit */;
+			targetProxy = F7D30CCF2F69A4CB0027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CD52F69A4CE0027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CAC2F696A1D00D00DD0 /* DesignSystem */;
+			targetProxy = F7D30CD42F69A4CE0027E922 /* PBXContainerItemProxy */;
+		};
+		F7D30CD92F69A4DC0027E922 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7A23CE52F696A3500D00DD0 /* AnalyticsKit */;
+			targetProxy = F7D30CD82F69A4DC0027E922 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F7A23C8F2F69698200D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F7A23C902F69698200D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F7A23C922F69698200D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ExpenseMate/Preview Content\"";
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F7A23C932F69698200D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ExpenseMate/Preview Content\"";
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F7A23CA52F696A1200D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.CoreKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23CA62F696A1200D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.CoreKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23CB92F696A1D00D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.DesignSystem;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23CBA2F696A1D00D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.DesignSystem;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23CCC2F696A2600D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.AppDI;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23CCD2F696A2600D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.AppDI;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23CDF2F696A2D00D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.DatabaseKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23CE02F696A2D00D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.DatabaseKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23CF22F696A3500D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.AnalyticsKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23CF32F696A3500D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.AnalyticsKit;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23D052F696A4200D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.DashboardFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23D062F696A4200D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.DashboardFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23D182F696A4A00D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.ExpensesFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23D192F696A4A00D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.ExpensesFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23D2B2F696A5200D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.AddEditExpenseFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23D2C2F696A5200D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.AddEditExpenseFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23D3E2F696A5A00D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.ReportsFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23D3F2F696A5A00D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.ReportsFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F7A23D512F696A6300D00DD0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.CategoriesFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F7A23D522F696A6300D00DD0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DEVELOPMENT_TEAM = DVZDRKM39W;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = ExpenseMate.ExpenseMate.CategoriesFeature;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F7A23C792F69698100D00DD0 /* Build configuration list for PBXProject "ExpenseMate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23C8F2F69698200D00DD0 /* Debug */,
+				F7A23C902F69698200D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23C912F69698200D00DD0 /* Build configuration list for PBXNativeTarget "ExpenseMate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23C922F69698200D00DD0 /* Debug */,
+				F7A23C932F69698200D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23CA42F696A1200D00DD0 /* Build configuration list for PBXNativeTarget "CoreKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23CA52F696A1200D00DD0 /* Debug */,
+				F7A23CA62F696A1200D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23CB82F696A1D00D00DD0 /* Build configuration list for PBXNativeTarget "DesignSystem" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23CB92F696A1D00D00DD0 /* Debug */,
+				F7A23CBA2F696A1D00D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23CCB2F696A2600D00DD0 /* Build configuration list for PBXNativeTarget "AppDI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23CCC2F696A2600D00DD0 /* Debug */,
+				F7A23CCD2F696A2600D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23CDE2F696A2D00D00DD0 /* Build configuration list for PBXNativeTarget "DatabaseKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23CDF2F696A2D00D00DD0 /* Debug */,
+				F7A23CE02F696A2D00D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23CF12F696A3500D00DD0 /* Build configuration list for PBXNativeTarget "AnalyticsKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23CF22F696A3500D00DD0 /* Debug */,
+				F7A23CF32F696A3500D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23D042F696A4200D00DD0 /* Build configuration list for PBXNativeTarget "DashboardFeature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23D052F696A4200D00DD0 /* Debug */,
+				F7A23D062F696A4200D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23D172F696A4A00D00DD0 /* Build configuration list for PBXNativeTarget "ExpensesFeature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23D182F696A4A00D00DD0 /* Debug */,
+				F7A23D192F696A4A00D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23D2A2F696A5200D00DD0 /* Build configuration list for PBXNativeTarget "AddEditExpenseFeature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23D2B2F696A5200D00DD0 /* Debug */,
+				F7A23D2C2F696A5200D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23D3D2F696A5A00D00DD0 /* Build configuration list for PBXNativeTarget "ReportsFeature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23D3E2F696A5A00D00DD0 /* Debug */,
+				F7A23D3F2F696A5A00D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7A23D502F696A6300D00DD0 /* Build configuration list for PBXNativeTarget "CategoriesFeature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A23D512F696A6300D00DD0 /* Debug */,
+				F7A23D522F696A6300D00DD0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F7A23C762F69698100D00DD0 /* Project object */;
+}
